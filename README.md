@@ -1,4 +1,4 @@
-# 🤖 Inmersión en Agentes de IA — Alura Latam
+# 🤖 Inmersión DEV AGENTES DE AI — Alura Latam
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Y8c3dsvkoM9OOFWAm8wMUdlH_s0ZSJOp)
 
@@ -108,10 +108,10 @@ El agente decide automáticamente cómo responder según la naturaleza de la pre
 
 ## ⚙️ Requisitos y configuración
 
-Los notebooks están diseñados para ejecutarse en **Google Colab**. Antes de correrlos necesitas:
+Los notebooks están diseñados para ejecutarse en **Google Colab**. Antes de correrlos se necesita:
 
 ### 1. Claves de API
-Configura los siguientes secrets en Colab (`🔑 Secrets`):
+Configurar los siguientes secrets en Colab (`🔑 Secrets`):
 
 | Secret | Descripción |
 |---|---|
@@ -128,21 +128,21 @@ pip install google-genai langchain-community pypdf langchain-text-splitters \
 ```
 
 ### 3. PDFs propios
-En la Clase 2 se suben documentos PDF que servirán como base de conocimiento del agente RAG. Los documentos usados originalmente durante el curso fueron proporcionados por Alura Latam como material didáctico (información ficticia generada por IA sobre una empresa llamada *Carraruquía*). Para reproducir el proyecto puedes usar cualquier PDF de tu elección.
+En la Clase 2 se suben documentos PDF que servirán como base de conocimiento del agente RAG. Los documentos usados originalmente durante el curso fueron proporcionados por Alura Latam como material didáctico (información ficticia generada por IA sobre una empresa llamada *Carraruquía*). Para reproducir el proyecto se puede usar cualquier PDF de su elección.
 
 ---
 
 ## 🚀 ¿Cómo usar los notebooks?
 
-1. Haz clic en el badge **Open in Colab** al inicio de este README.
-2. Configura tus API Keys en la sección de Secrets de Colab.
-3. Ejecuta las celdas en orden.
-4. En el punto de carga de PDFs, sube tus propios documentos.
-5. En la Clase 3, prueba el agente con `ejecutar_agente("tu pregunta aquí")`.
+1. Hacer clic en el badge **Open in Colab** al inicio de este README.
+2. Configurar las API Keys en la sección de Secrets de Colab.
+3. Ejecutar las celdas en orden.
+4. En el punto de carga de PDFs, pueden subir sus propios documentos.
+5. En la Clase 3, se puede probar el agente con `ejecutar_agente("tu pregunta aquí")`.
 
 ---
 
-## 📚 Conceptos clave que se aprenden
+## 📚 Conceptos clave aprendidos
 
 - **RAG (Retrieval-Augmented Generation):** técnica que combina búsqueda semántica con generación de texto para que el LLM responda solo con información verificada.
 - **Embeddings:** representaciones vectoriales del texto que permiten comparar semánticamente fragmentos de documentos con una pregunta.
@@ -154,4 +154,4 @@ En la Clase 2 se suben documentos PDF que servirán como base de conocimiento de
 
 ## 🎓 Créditos
 
-Proyecto desarrollado por **Andrés Muñoz** como parte de la **Inmersión en Agentes de IA** organizada por [Alura Latam](https://www.aluracursos.com/).
+Proyecto desarrollado por **Andrés Muñoz** como parte de la **Inmersión DEV AGENTES DE AI** organizada por [Alura Latam](https://www.aluracursos.com/).
